@@ -1,4 +1,4 @@
-```markdown
+
 # Heartbleed (CVE-2014-0160): Análisis y Explotación 🔍
 
 > *Documentación detallada sobre la vulnerabilidad Heartbleed (CVE-2014-0160), su explotación práctica y su uso en la máquina **Valentine** de HackTheBox.*
@@ -201,4 +201,3 @@ Heartbleed fue una de las **vulnerabilidades más críticas** de la historia, pe
 
 ---
 
-**📌 Nota
